@@ -132,8 +132,8 @@ The Zapp.ie solution uses GitHub workflow for continuous integration and deploym
 
 | **ID** | **Title**                 | **Description**                                            | **Mitigation**                                     |
 |--------|---------------------------|------------------------------------------------------------|----------------------------------------------------|
-| 001    | LNbits API functionality  | API limitations mean we have to query not very efficiently | Raise issues with LNbits, and in future submit PRs |
-| 002    | LNbits Admin limitations  | Some UI features around user management are limited        | Raise improvements with LNbitd, and submit PRs     |
+| 001    | LNbits API functionality  | API limitations mean we have to query inefficient          | Raise issues with LNbits, and in future submit PRs |
+| 002    | LNbits Admin limitations  | Some UI features around user management are limited        | Raise improvements with LNbits, and submit PRs     |
 | 003    | Bot Frame challenges      | Deploying bots can be programmatic with clashing IDs etc.  | Raise tickets, document typical fixes              |
 
 ---
