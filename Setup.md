@@ -22,7 +22,7 @@ If you prefer to develop against your own LNbits instance, or require an instanc
 1. Login to [My LNbits](https://my.lnbits.com)
 1. Click `New instance`.
 
-### LNbits extensions
+### User Manager extension
 
 To install `User Manager`:
 
@@ -30,7 +30,9 @@ To install `User Manager`:
 1. Go to `Manage` > `Extensions` and select `All` and search `User Manager`.
 1. For the `User Manager` click `Manage` and `Install` the latest version.
 
-To install `Nostr Market`:
+### Nostr Market extension
+
+The Nostr Market extension is used for the rewards. To install `Nostr Market`:
 
 1. Login with `Super User` to your LNbits instance.
 1. Go to `Manage` > `Extensions` and select `All` and search `Nostr Market`.
