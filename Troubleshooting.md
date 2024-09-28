@@ -22,11 +22,22 @@
       Unable to deploy bot.
     </td>
     <td valign="top">
-      Ensure that custom app uploads are allowed:<br><br>
-
-1. Login to <a href="https://admin.teams.microsoft.com/dashboard">Microsoft Teams Administration</a> using the global administrator account you created above.
-1. Go to `Teams apps` > `Setup Policies` > `Global`.
-1. Make sure that Toggle for `Upload custom apps` is in `On` position.
-1. Click `Save` and your test tenant can permit custom app upload.
+      <p>Ensure that custom app uploads are allowed:</p>
+<ol>
+      <li>Login to <a href="https://admin.teams.microsoft.com/dashboard">Microsoft Teams Administration</a> using the global administrator account you created above.</li>
+      <li>Go to <code>Teams apps</code> &gt; <code>Setup Policies</code> &gt; <code>Global</code>.</li>
+      <li>Make sure that Toggle for <code>Upload custom apps</code> is in <code>On</code> position.</li>
+      <li>Click <code>Save</code> and your test tenant can permit custom app upload.</li>
+</ol>
+      <p>Try deleting the following files and trying again:</p>
+<ol>
+      <li><code>build</code> &gt; <code>aad.manifest_local.json</code></li>
+      <li><code>env\.env.local</code></li>
+      <li><code>env\.env.local.user</code></li>
+      <li><code>.localConfigs</code></li>
+</ol>
+      <p>Try incrementing the <code>version</code> number in <code>appPackage\manifest.json</code></p>
+      <p>Try closing and re-opening VS Code.</p>
     </td>
+  </tr>
 </table>
