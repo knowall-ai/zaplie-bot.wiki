@@ -1,4 +1,4 @@
-## Creating a Microsoft development tenant
+## Microsoft development tenant
 
 To sign up for a new single-license tenant for development purposes go to [Microsoft 365](https://www.microsoft.com/en-gb/microsoft-365/business/compare-all-microsoft-365-business-products) and choose `Microsoft 365 Business Basic - Trial`. NB In our experience "purchasing" a trial (your card details are still required) failed, and we needed to purchase a `Microsoft 365 Business Basic` license.
 
@@ -15,11 +15,12 @@ To be able to deploy and run the bot, you need to enable uploading custom app in
 1. Make sure that Toggle for `Upload custom apps` is in `On` position.
 1. Click `Save` and your test tenant can permit custom app upload.
 
-## Set up LNbits
+## LNbits
 
-If you prefer to develop against your own LNbits instance:
+If you prefer to develop against your own LNbits instance, or require an instance for production:
 
-1. Navigate to [My LNbits](https://my.lnbits.com)
+1. Login to [My LNbits](https://my.lnbits.com)
+1. Click `New instance`.
 
 ### LNbits extensions
 
