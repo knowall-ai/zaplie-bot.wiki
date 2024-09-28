@@ -17,8 +17,16 @@
 1. Edit your card details and try again.
     </td>
   </tr>
-</table>
+  <tr>
+    <td valign="top">
+      Unable to deploy bot.
+    </td>
+    <td valign="top">
+      Ensure that custom app uploads are allowed:<br><br>
 
-| **Issue**     | **Resolution**                |
-|--------------------------------------------------------|------------------------------------------------------------------------|
-|  | 
+1. Login to <a href="https://admin.teams.microsoft.com/dashboard">Microsoft Teams Administration</a> using the global administrator account you created above.
+1. Go to `Teams apps` > `Setup Policies` > `Global`.
+1. Make sure that Toggle for `Upload custom apps` is in `On` position.
+1. Click `Save` and your test tenant can permit custom app upload.
+    </td>
+</table>
