@@ -40,4 +40,18 @@
       <p>Try closing and re-opening VS Code.</p>
     </td>
   </tr>
+  <tr>
+    <td>
+       <code>invalid_client: AADSTS650057: Invalid resource. The client has requested access to a resource which is not listed in the requested permissions in the client's application registration. Client app ID: 6070a4e4-56eb-4c93-b889-56955b9d95d8(Zapp.ie). Resource value from request: https://api.powerapps.com. Resource app ID: 475226c6-020e-4fb2-8a90-7a972cbfc1d4. List of valid resources from app registration: 00000003-0000-0000-c000-000000000000.</code>
+    </td>
+    <td>
+      <ol>
+        <li>Navigate to <a href="https://portal.azure.com">Azure Portal</a></li>
+        <li>Go to <b>App registrations</b> and <b>All applications</b> and search for the application with the Client app ID given in the error.</li>
+        <li>Open the app registration, and open <b>API registrations</b>.</li>
+        <li>Add the <b>PowerApps runtime service</b>.</li>
+        <li>Grant Admin consent.</li>
+      </ol>
+    </td>
+  </tr>
 </table>
