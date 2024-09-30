@@ -151,7 +151,7 @@ All backlog items will be covered, and test cases will be traced to ensure compr
 
 | Account                        | Role/Persona | Environment | Domain   | Notes               |
 |---------------------------------|--------------|-------------|----------|---------------------|
-| edit.weeks@evrosdemo.onmicrosoft.com | Teammate      | Test        | Eir Evo  | Test Engineer account|
+|  | Teammate      | Test        | Eir Evo  | Test Engineer account|
 
 ### CI/CD
 
@@ -291,9 +291,9 @@ The environments section focuses on the setup and configuration of project envir
 
 | Account                              | Role/Persona  | Environment | Domain  | Notes                          |
 | ------------------------------------- | ------------- | ----------- | ------- | ------------------------------ |
-| edit.weeks@evrosdemo.onmicrosoft.com  | Teammate      | Test        | Eir Evo | Test Engineer account           |
-| ajadhav@evrosdemo.onmicrosoft.com     | System Admin  | Test        | Eir Evo | Tech-Lead                       |
-| edit.weeks@evrosdemo.onmicrosoft.com  | Teammate      | Production  | Client  | Test Engineer and Tech Lead     |
+|  | Teammate      | Test        | Eir Evo | Test Engineer account           |
+|      | System Admin  | Test        | Eir Evo | Tech-Lead                       |
+|  | Teammate      | Production  | Client  | Test Engineer and Tech Lead     |
 
 ### Client Testers
 
