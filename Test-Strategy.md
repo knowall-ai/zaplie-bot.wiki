@@ -41,62 +41,165 @@ The Test Strategy covers the following areas:
 
 ## Scope
 
-This section outlines the boundaries of testing activities for the project.
+This section of the Test Strategy outlines the extent and boundaries of the testing activities to be conducted for the project. It defines what aspects of the product will be tested, as well as what falls outside the testing scope. This section ensures that all stakeholders have a clear understanding of the areas covered and the limitations of the testing process.
+
+By clearly defining the testing scope, this section ensures that the testing efforts are focused on the critical functionalities of the product while providing transparency on areas that are not part of the formal testing process. This helps streamline the testing process and allows stakeholders to align their expectations accordingly.
 
 ### Testing Scope: Features to be tested
 
-| ID    | Feature |
-|-------|---------|
+The following features will be thoroughly tested to ensure their functionality, reliability, and compliance with defined requirements:
+
+| ID    | Feature                                       |
+|-------|-----------------------------------------------|
 | 83586 | Enabler: Lightning Liquidity (Funding Source) |
-| 89508 | React App - Total Zaps Sent Component |
-| 89507 | React App - Leaderboard Component |
-| 90545 | SSO Authentication |
-| 89192 | React App - Rewards carousel component |
-| ...   | ...     |
+| 89508 | React App - Total Zaps Sent Component         |
+| 89507 | React App - Leaderboard Component             |
+| 90545 | SSO Authentication                           |
+| 89192 | React App - Rewards Carousel Component        |
+| 89522 | React App - Admin - LNBits Settings           |
+| 89551 | React App - Admin - Permissions               |
+| 89525 | React App - Allowance Component               |
+| 89982 | React App - Wallet - Send & Receive Payment   |
+| 89981 | React App - Wallet - Transaction History      |
+| 83588 | Bot - Notification - Zap Received             |
+| 83562 | Bot - Send Zap Pop-Up                         |
+| 89513 | LNBits Extension - Allowance Schedule         |
 
 ### Testing Scope: Features not to be tested
 
-| ID    | Feature |
-|-------|---------|
-| 83477 | Enabler: Project Instantiation |
-| 83490 | Enabler: Application Lifecycle Management |
-| 83517 | Enabler: Technical Solution Design |
-| ...   | ...     |
+The following aspects fall outside the testing scope and will not be subject to formal testing (primarily as these Features are enablers rather than functional features):
+
+| ID    | Feature                                    |
+|-------|--------------------------------------------|
+| 83477 | Enabler: Project Instantiation             |
+| 83490 | Enabler: Application Lifecycle Management  |
+| 83517 | Enabler: Technical Solution Design         |
+| 83500 | Enabler: Test Strategy                     |
+| 83586 | Enabler: Lightning Liquidity (Funding Source) |
+| 83584 | Enabler: LNBits Setup                      |
 
 ### Configuration Scope
 
-The application will be tested on various devices and browsers, including:
+The application is executed for Evo Labs team. Main user interface – browser (latest Google Chrome, Edge and Firefox), standard office equipment configuration, also IOS and Android devices.
 
-- **Browsers**: Latest Google Chrome, Edge, and Firefox
-- **Devices**:
-  - Windows 10: Microsoft Surface Laptop
-  - iOS 17.6.1: iPhone 13 Pro Max
-  - Android 14: Samsung Galaxy A55
+### Devices
+
+The following devices will be used for testing:
+
+| Operating System | Hardware               | Browsers       |
+|------------------|------------------------|----------------|
+| Windows 10       | Microsoft Surface Laptop| Google Chrome  |
+| Windows 11       |                         | Google Chrome  |
+| iOS 17.6.1       | iPhone 13 Pro Max       | Safari         |
+| Android 14       | Samsung Galaxy A55      | Google Chrome  |
 
 ## Types of Testing
 
 ### Scope Decisions
 
-| Test Types                 | Scope   | Responsibility        | Notes                         |
-|----------------------------|---------|-----------------------|-------------------------------|
-| Requirements Testing        | Yes     | Prepper               |                               |
-| Design Testing              | Limited | Technical Team Lead   |                               |
-| Manual Functional Testing   | Yes     | Test Engineer         |                               |
-| Regression Testing          | Yes     | Test Engineer         |                               |
-| Security Testing            | Limited | Test Engineer         |                               |
-| Code Quality Testing        | Yes     | Technical Team Lead   |                               |
-| Automated Functional Testing| No      |                       |                               |
-| Automated UI Testing        | No      |                       |                               |
-| ...                        | ...     | ...                   | ...                           |
+| Test Types                    | Scope   | Responsibility        | Notes                       |
+|-------------------------------|---------|-----------------------|-----------------------------|
+| Requirements Testing           | Yes     | Prepper               |                             |
+| Design Testing                 | Limited | Technical Team Lead   |                             |
+| Manual Functional Testing      | Yes     | Test Engineer         |                             |
+| Regression Testing             | Yes     | Test Engineer         |                             |
+| Security Testing               | Limited | Test Engineer         |                             |
+| Code Quality Testing           | Yes     | Technical Team Lead   |                             |
+| Automated Functional Testing   | No      |                       |                             |
+| Automated UI Testing           | No      |                       |                             |
+| Automated Unit Testing         | No      |                       |                             |
+| Integration Testing            | No      |                       |                             |
+| Deployment Testing             | Yes     | Technical Team Lead   |                             |
+| Performance Testing            | Limited | Test Engineer         | Test basic performance issues|
+| Load Testing                   | No      |                       | Expected standard platform behavior |
+| Stress Testing                 | No      |                       | Expected standard platform behavior |
+| UI/UX Testing                  | Yes     | Test Engineer         |                             |
+| Chaos Monkey Testing           | No      | Test Engineer         |                             |
+| Acceptance Testing             | Yes     | Client                |                             |
+| Pull Request Review Testing    | Yes     | Test Engineer         |                             |
+
+### Requirements Testing
+
+Requirements Testing should be executed by the Prepper and Technical Team Lead with the Test Engineer:
+
+- Check the standard alignment (if applied)
+- Test requirements quality (verify requirements backlog)
+- Test traceability between system requirements and business requirements
+- Test traceability between user stories and automated business process
+
+### Design Testing
+
+A single Design review will be performed once per project and should cover key design risks. The Design Testing should be executed by one or several external Architect and Consultants and cover:
+
+- Verify used components (React Apps, LNbits, Power Automate, Azure, etc.) – their necessity, review alternatives and architecture decisions that prove the correct selection. 
+- Verify licensing requirements for the solution. 
+- Verify integration schema (master data systems, formats, security implications)
+
+### Manual Functional Testing
+
+Manual Functional Testing is conducted by the Test Engineer with the following approach:
+
+- Test Plan and Test Cases: Manual testing is performed according to the Test Plan, encompassing the Test Cases specified within it.
+- Test Case Definitions and Checklist: QA combines unique Test Case Definitions with a Checklist for standard test activities, ensuring comprehensive test coverage.
+- Constant Case Actualization: Test cases are regularly updated, ensuring all manual steps are aligned with the latest system deviations and support requirements, ensuring that all test cases remain accurate and up to date.
+- Test Execution on Completed User Stories: Tests are executed on completed User Stories, tracking the progress using Test Points to mark completed testing activities.
+- Re-Testing for Reopened Issues: If a developer reopens a bug or enhancement, Test engineers must re-test the related Test Cases to validate the fixes or changes.
+- Problem Reporting: Any issues discovered during testing are documented and linked to relevant Bugs or Enhancements for proper tracking and resolution.
+
+### Regression Testing
+
+Regression tests will be performed by the Test Engineer to ensure that any new changes or updates to the system do not negatively impact existing functionalities. The regression testing process includes:
+
+- Reusing existing test material to validate the system against known test cases and scenarios.
+- Extensively automating functional regression tests (where applicable) to efficiently validate repetitive test cases.
+- Including regression testing as part of the next test plan, with a specific test suite dedicated to highlighting regression tests.
+
+The regression testing needs will be determined based on several factors, including:
+
+- Test case bug statistics, such as the number of bugs and reopened issues, to identify areas that may require additional scrutiny.
+- Checking test cases against related platform thresholds or throttles, such as security and size limits, to ensure compliance.
+- Addressing any specific risks associated with the User Story or Feature being developed.
+- Taking into consideration known platform stability issues (known issues) that could impact the application.
+- Considering the priority and severity of test cases to prioritize critical areas during regression testing.
+- Factoring in decisions made by the Product Owner regarding features and changes.
+
+By conducting regression testing, the project ensures that updates and enhancements are implemented without introducing unintended consequences to the existing functionality, maintaining the overall quality and stability of the system. 
+
+### Security Testing
+
+Security testing will be performed by the Test Engineer to confirm that each role has the appropriate and correct access levels. Security testing is aimed at identifying and verifying the effectiveness of security control. It is essential to ensure that applications and data are protected from unauthorized access, data breaches, and other potential security risks. The testing process includes:
+
+Role-based access control is properly implemented:
+
+- Verify that different roles (e.g., administrators, users, guests) have assigned specific access rights based on their responsibilities and privileges.
+- Ensure that only authorized users can access certain functionalities or data within the application.
+
+Data access restrictions are enforced:
+
+- Confirm that users can only access the data they are authorized to view, edit, or delete based on their roles and permissions.
+
+It should be noted that an assumption is made that Microsoft will have performed extensive security testing of the platform, and that is therefore out of the scope of our testing, and as such our testing will focus on users’ roles and permissions.
+
+
 
 ## Regression Testing Matrix
 
-| Feature ID | Feature Title                   | Dependent Feature                   |
-|------------|----------------------------------|-------------------------------------|
-| 89508      | React App - Total Zaps Sent      | React App - Leaderboard Component   |
-| 89507      | React App - Leaderboard Component| React App - Total Zaps Sent         |
-| 90545      | SSO Authentication              |                                     |
-| ...        | ...                              | ...                                 |
+The following table provides an overview of features and their dependent features to guide regression testing.
+
+| Feature ID | Feature Title                        | Dependent Feature(s)                       |
+|------------|--------------------------------------|--------------------------------------------|
+| 89508      | React App - Total Zaps Sent Component| React App - Leaderboard Component, React App - Wallet - Send & Receive Payment |
+| 89507      | React App - Leaderboard Component    | React App - Total Zaps Sent Component, React App - Wallet - Send & Receive Payment |
+| 90545      | SSO Authentication                   |                                            |
+| 89192      | React App - Rewards Carousel Component| React App - Leaderboard Component, React App - Total Zaps Sent Component |
+| 89522      | React App - Admin - LNBits Settings  | React App - Admin - Permissions             |
+| 89551      | React App - Admin - Permissions      | React App - Admin - LNBits Settings         |
+| 89525      | React App - Allowance Component      | React App - Leaderboard Component, React App - Total Zaps Sent Component, React App - Wallet - Send & Receive Payment |
+| 89982      | React App - Wallet - Send & Receive Payment | React App - Leaderboard Component, React App - Total Zaps Sent Component |
+| 89981      | React App - Wallet - Transaction History | React App - Leaderboard Component, React App - Total Zaps Sent Component, React App - Wallet - Send & Receive Payment |
+| 83588      | Bot - Notification - Zap Received    | React App - Leaderboard Component, React App - Total Zaps Sent Component, React App - Wallet - Send & Receive Payment |
+| 83562      | Bot - Send Zap Pop-Up                | React App - Leaderboard Component, React App - Total Zaps Sent Component |
+| 89513      | LNBits Extension - Allowance Schedule| React App - Allowance Component             |
 
 ## Testing Schedule
 
@@ -120,12 +223,17 @@ All backlog items will be covered, and test cases will be traced to ensure compr
 
 ### Roles and Responsibilities
 
-| Role                 | Inputs from Test Engineer | Output for Test Engineer |
-|----------------------|---------------------------|--------------------------|
-| Product Owner        | Test Strategy              | Testing Constraints       |
-| Stakeholders         | Test Strategy              | Bugs, Enhancements        |
-| Client Testers       | Test Strategy, Test Plan   | Bugs, Enhancements        |
-| ...                  | ...                        | ...                      |
+| Role                        | Inputs from Test Engineer        | Output for Test Engineer                |
+|-----------------------------|----------------------------------|-----------------------------------------|
+| Product Owner               | Test Strategy                    | Testing Constraints, Priorities         |
+| Stakeholders                | Test Strategy                    | Bugs, Enhancements, Requirements Clarification |
+| Client Testers              | Test Strategy, Test Plan         | Bugs, Enhancements                      |
+| Project Manager / Scrum Master | Test Strategy, Estimation, Test Plan, Backlog | Testing Constraints, Priorities, Resource Allocation |
+| Business Analyst            | Test Strategy                    | Stakeholders Profiles, Business Process, Business Cases, Business Requirements |
+| Architect                   | Test Strategy                    | Environment Specification               |
+| Functional Consultant       | Test Strategy                    | Detailed Solution Design, Fit & Gap Analysis |
+| Developer                   | Test Strategy, Bugs, Enhancements| Resolutions                             |
+| DevOps Engineer             | Test Strategy                    | Release Pipeline, Accounts              |
 
 ### Deliverables
 
