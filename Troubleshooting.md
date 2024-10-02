@@ -78,4 +78,12 @@ Failed to Execute lifecycle deploy due to failed action: cli/runNpmCommand. Scri
       Go to <a href="https://admin.teams.microsoft.com/">Teams Administration</a> and ensure your app has been published and is not blocked.</br/><br/>
     </td>
   </tr>
+  <tr>
+    <td valign="top">
+      Failed to parse URL from undefined/usermanager/api/v1/users?extra={"aadObjectId":"aaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaaaa"}
+    </td>
+    <td valign="top">
+      The environment variables are not available.
+    </td>
+  </tr>
 </table>
