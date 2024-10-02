@@ -88,10 +88,9 @@ The following devices will be used for testing:
 
 | Operating System | Hardware               | Browsers       |
 |------------------|------------------------|----------------|
-| Windows 10       | Microsoft Surface Laptop| Google Chrome  |
 | Windows 11       |                         | Google Chrome  |
-| iOS 17.6.1       | iPhone 13 Pro Max       | Safari         |
-| Android 14       | Samsung Galaxy A55      | Google Chrome  |
+
+For avoidance of doubt, the solution will not be tested on mobile devices and is intended for desktop use in this release.
 
 ## Types of Testing
 
@@ -180,8 +179,6 @@ Data access restrictions are enforced:
 
 It should be noted that an assumption is made that Microsoft will have performed extensive security testing of the platform, and that is therefore out of the scope of our testing, and as such our testing will focus on users’ roles and permissions.
 
-
-
 ## Regression Testing Matrix
 
 The following table provides an overview of features and their dependent features to guide regression testing.
@@ -207,6 +204,7 @@ The following table provides an overview of features and their dependent feature
 |-------------------|------------------|--------------|----------|
 | UAT session I.     | 25th September   | Ben Weeks    | Feature 90545: SSO Authentication |
 | UAT session II.    | 2nd October      | Ben Weeks    | Feature 89981: React App - Wallet - Transaction History |
+| UAT session III.    | 3rd October      | Ben Weeks    | Feature XXXX: Send & Receive <br> Feature XXXX: LNbits Allowance Extension |
 
 ## Constraints and Rules
 
@@ -249,7 +247,7 @@ All backlog items will be covered, and test cases will be traced to ensure compr
 
 | Type         | Scope   | Domain  | Quantity | Description |
 |--------------|---------|---------|----------|-------------|
-| Engineering  | Yes     | Eir Evo | 1        | Development environment |
+| Engineering  | Yes     | Eir Evo | 1        | Individual sandboxes |
 | Test         | Yes     | Eir Evo | 1        | Testing environment     |
 | Production   | Yes     | Eir Evo | 1        | Live environment        |
 
