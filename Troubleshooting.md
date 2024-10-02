@@ -69,4 +69,13 @@ Failed to Execute lifecycle deploy due to failed action: cli/runNpmCommand. Scri
        </ol>
     </td>
   </tr>
+  <tr>
+    <td valign="top">
+      You cannot see the bot in Teams
+    </td>
+    <td valign="top">
+      Ensure that the <code>Provision</code> and <code>Publish</code> steps have been run in VS Code Teams Extension.<br/><br/>
+      Go to <a href="https://admin.teams.microsoft.com/">Teams Administration</a> and ensure your app has been published and is not blocked.</br/><br/>
+    </td>
+  </tr>
 </table>
