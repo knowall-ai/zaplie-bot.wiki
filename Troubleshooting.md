@@ -54,4 +54,19 @@
       </ol>
     </td>
   </tr>
+  <tr>
+    <td valign="top">
+      You receive the following error when you try to deploy the bot:
+<code>
+Failed to Execute lifecycle deploy due to failed action: cli/runNpmCommand. ScriptExecutionError:Unable to execute script action.. Env output: {}
+</code>
+    </td>
+    <td valign="top">
+       <ol>
+         <li>Delete the <code>nodule_modules</code> folder. From the command line you can run <code>Remove-Item -Recurse -Force node_modules</code></li>
+         <li>Delete <code>package-lock.json</code> file. From the commmand line you can run <code>Remove-Item -Force package-lock.json</code></li>
+         <li>Run <code>npm install</code></li>
+       </ol>
+    </td>
+  </tr>
 </table>
