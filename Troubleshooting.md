@@ -86,4 +86,39 @@ Failed to Execute lifecycle deploy due to failed action: cli/runNpmCommand. Scri
       The environment variables are not available.
     </td>
   </tr>
+  <tr>
+    <td valign="top">
+      You receive the following error when you try to provision the bot:<br/><br/>
+      <code>(×) Error: coordinator.ResourceGroupNotExistError: The resource group 'rg-Zapp5db0f0-dev' cannot be found in subscription '00000000-0000-0000-0000-000000000000'.</code>
+    </td>
+    <td valign="top">
+      This can occur if you try to delete a previous installation, and the resource group no longer exists. To restore the resource group, you can run:<br/><br/>
+      <code>
+        az group create --name rg-Zapp5db0f0-dev --location "UK South" --subscription 00000000-0000-0000-0000-000000000000 
+      </code>
+      <br/><br/>
+      Delete the <code>localConfig</code> file and run the provisioning again.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">Uploading customised apps is not allowed.</td>
+    <td valign="top">
+      <ol>
+        <li>Open a web browser and go to the Microsoft Teams admin center.</li>
+        <li>Sign in with your admin credentials.</li>
+        <li>In the left-hand navigation pane, go to Teams apps.</li>
+        <li>Click on Manage apps.</li>
+        <li>In the Manage apps section, click on Actions > Org-wide app settings.</li>
+        <li>Ensure <b>Let users install and use available apps by default</b> is switched on.</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+     <td valign="top">When trying to publish the app in the Microsoft Teams Admin, you see:<br/><br/>
+       <code>We can't get details related to this app. Try again. If you continue to have problems, contact Microsoft.</code><br/><br/>
+       Or in the console you see:<br/><br/>
+       <code>safeFunc() unexpected failure in onInvoke: TypeError: Cannot read properties of undefined (reading 'stagedAppEntitlement') at TypeError: Cannot read properties of undefined (reading 'stagedAppEntitlement')</code>
+     </td>
+     <td valign="top">The error message indicates that there is an issue with reading a property (stagedAppEntitlement) that is undefined. This could be due to a misconfiguration in your app manifest or an issue with the environment variables not being correctly loaded.</td>
+  </tr>
 </table>
