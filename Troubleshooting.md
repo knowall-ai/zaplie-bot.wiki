@@ -56,7 +56,7 @@
   </tr>
   <tr>
     <td valign="top">
-      You receive the following error when you try to deploy the bot:
+      You receive the following error when you try to deploy the bot:<br/><br/>
 <code>
 Failed to Execute lifecycle deploy due to failed action: cli/runNpmCommand. ScriptExecutionError:Unable to execute script action.. Env output: {}
 </code>
