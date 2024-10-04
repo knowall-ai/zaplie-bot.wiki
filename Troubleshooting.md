@@ -57,9 +57,7 @@
   <tr>
     <td valign="top">
       You receive the following error when you try to deploy the bot:<br/><br/>
-<code>
-Failed to Execute lifecycle deploy due to failed action: cli/runNpmCommand. ScriptExecutionError:Unable to execute script action.. Env output: {}
-</code>
+<code>Failed to Execute lifecycle deploy due to failed action: cli/runNpmCommand. ScriptExecutionError:Unable to execute script action.. Env output: {}</code>
     </td>
     <td valign="top">
        <ol>
@@ -93,9 +91,7 @@ Failed to Execute lifecycle deploy due to failed action: cli/runNpmCommand. Scri
     </td>
     <td valign="top">
       This can occur if you try to delete a previous installation, and the resource group no longer exists. To restore the resource group, you can run:<br/><br/>
-      <code>
-        az group create --name rg-Zapp5db0f0-dev --location "UK South" --subscription 00000000-0000-0000-0000-000000000000 
-      </code>
+      <code>az group create --name rg-Zapp5db0f0-dev --location "UK South" --subscription 00000000-0000-0000-0000-000000000000</code>
       <br/><br/>
       Delete the <code>localConfig</code> file and run the provisioning again.
     </td>
@@ -121,4 +117,7 @@ Failed to Execute lifecycle deploy due to failed action: cli/runNpmCommand. Scri
      </td>
      <td valign="top">The error message indicates that there is an issue with reading a property (stagedAppEntitlement) that is undefined. This could be due to a misconfiguration in your app manifest or an issue with the environment variables not being correctly loaded.</td>
   </tr>
+  <tr>
+    <td valign="top">You see <code>Failed to load</code> when running commands on a local bot</td>
+    <td valign="top">⁠Remove the <code>BOT_ENDPOINT</code>, <code>BOT_DOMAIN</code> and <code>BOT_ID</code> from <code>.env.local</code> and try again.
 </table>
