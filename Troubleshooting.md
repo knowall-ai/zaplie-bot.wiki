@@ -119,5 +119,21 @@
   </tr>
   <tr>
     <td valign="top">You see <code>Failed to load</code> when running commands on a local bot</td>
-    <td valign="top">⁠Remove the <code>BOT_ENDPOINT</code>, <code>BOT_DOMAIN</code> and <code>BOT_ID</code> from <code>.env.local</code> and try again.
+    <td valign="top">⁠Remove the <code>BOT_ENDPOINT</code>, <code>BOT_DOMAIN</code> and <code>BOT_ID</code> from <code>.env.local</code> and try again.</td>
+  </tr>
+  <tr>
+    <td valign="top">When trying to run the React web app, you receive<br/><br/>
+<code>chroma__default.default.scale is not a function
+TypeError: chroma__default.default.scale is not a function</code>
+    </td>
+    <td valign="top">
+      <ol>
+        <li>Clear the browser cache.</li>
+        <li>Rebuild the node_module folder running:<br/>
+<pre><code>Remove-Item -Recurse -Force node_modules
+Remove-Item -Force package-lock.json
+npm install</code></pre></li>
+      </ol>
+    </td>
+  </tr>
 </table>
