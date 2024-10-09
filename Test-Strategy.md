@@ -291,22 +291,76 @@ We created a Regression Testing Matrix to provide a clear and concise way to und
 
 | Session           | Date             | Persons      | Features |
 |-------------------|------------------|--------------|----------|
-| UAT session I.     | 25th September   | Ben Weeks    | Feature 90545: SSO Authentication |
-| UAT session II.    | 2nd October      | Ben Weeks    | Feature 89981: React App - Wallet - Transaction History |
-| UAT session III.    | 3rd October      | Ben Weeks    | Feature XXXX: Send & Receive <br> Feature XXXX: LNbits Allowance Extension |
+| UAT session I.     | 25th September   | Ben Weeks    | Feature 90545: SSO Authentication, Feature 89507: React App - Leaderboard Component, Feature 89508: React App - Total Zaps Sent Component, Feature 89192: React App - Rewards carousel component |
+| UAT session II.    | 2nd October      | Ben Weeks    | Feature 89981: React App - Wallet - Transaction History, Feature 89982: React App - Wallet - Send & Receive Payment, Feature 89525: React App - Allowance Component |
 
 ## Constraints and Rules
 
+This section outlines the constraints and rules that govern the testing process for the project. By addressing these constraints and rules in the Test Strategy, the testing process will be well-aligned with project goals, priorities, and legal requirements. This ensures that the testing efforts are focused on critical areas, delivering a high-quality product that meets user expectations and complies with relevant regulations.
+
 ### Project Constraints
 
-- **Time Constraints**: Testing will follow the project's sprint iterations.
-- **Cost Constraints**: Testing will be executed within the defined budget.
+- Time Constraints: The testing activities will be aligned with the project's planned sprint iterations. That is, the Features in the current Sprint will also be tested in that Sprint or Sprints. Test efforts will be conducted within the designated timeframes to ensure timely delivery of high-quality software.
+- Cost Constraints: The testing activities will be managed and executed in accordance with the defined test budget, ensuring efficient resource allocation and cost-effectiveness.
+
+### Project Priorities
+
+QA priorities will be closely aligned with the priority of User Stories. Testing efforts will be directed toward high-priority User Stories to address critical functionalities first and ensure that the most important features are thoroughly validated.
 
 ### Test Coverage
 
-All backlog items will be covered, and test cases will be traced to ensure comprehensive coverage.
+All backlog items will be covered in the testing process. Test scenarios and cases will be designed to encompass all identified backlog items, ensuring comprehensive coverage of the project's requirements and functionalities.
+
+Test coverage will be controlled by work item traces, establishing traceability between test cases and corresponding requirements or User Stories.
+
+### Legal Constraints
+
+GDPR Compliance: The testing process will adhere to all applicable General Data Protection Regulation (GDPR) rules and guidelines to ensure the protection of user data and maintain regulatory compliance.
+
+### Resource Constraints
+
+The availability of testing resources, including personnel, hardware, and software tools, will be considered during the planning and execution of testing activities. Efforts will be made to optimize resource utilization for efficient testing.
+
+### Risk Management
+
+Risk-based testing strategies will be employed to identify and prioritize critical areas for testing based on potential impact and probability of occurrence.
 
 ## QA Process
+
+The QA Process is a vital phase in solution delivery that ensures the quality, reliability, and functionality of the deliverable. Through rigorous testing and evaluation, it identifies and addresses issues, leading to a high-quality and user-friendly solution that is of value to the client. Our Test Engineers collaborate to plan, design, and execute tests, driving continuous improvement and delivering a high-value solution, that is of high, and at a high cadence.
+
+### Inputs
+
+#### General inputs
+
+The following general inputs are essential for initiating the QA process:
+
+- Initial Project Documentation: The Epic proposal, including the objective and lean business case, technical solution, and delivery plans, will be reviewed to gain a comprehensive understanding of Epic's objectives and scope.
+- Initial Backlog: The initial backlog of User Stories and Features will serve as a foundation for developing test scenarios and test cases aligned with Epic's functionalities.
+- Applicable Legal and Internal Rules and Constraints: Any legal requirements or internal rules that pertain to the project will be considered during the QA process to ensure compliance and adherence to industry standards.
+
+#### Data inputs
+
+During the QA process, test data will be inserted into the solution to test the performance of the system.
+
+#### UX related inputs
+
+The following UX-related inputs will be considered during the QA process:
+
+- UX Standards/Guidelines: UX standards and guidelines, if provided, will be considered to assess the application's user interface and user experience against established best practices.
+- Brand Definition Brand Books: Brand definition and brand books will be referred to when evaluating the application's visual elements and ensuring adherence to the brand's identity and guidelines.
+
+### Process
+
+| Process                  | Scope | Approach                                                                                         |
+|-------------------------|-------|-------------------------------------------------------------------------------------------------|
+| Strategy Definition     | Yes   | Define Test Strategy (this document)                                                             |
+| Test Design             | Yes   | Test Cases: Based on the initial requirement and on the DevOps backlog populated by the product owner |
+| Test Planning           | Yes   | Iteration-based: Test cases are selected based on the current iteration scope. Regression selection is executed based on the Regression mark for the previous iteration scope |
+| Test Execution          | Yes   | Manual test execution according to the plan                                                      |
+| Bug & Enhancement Tracking | Yes   | Bugs & Enhancements are tracked as a separate record. Must be subordinated to User Stories      |
+| QA Reporting            | Yes   | Testing Dashboard                                                                                |
+
 
 ### Roles and Responsibilities
 
@@ -324,37 +378,214 @@ All backlog items will be covered, and test cases will be traced to ensure compr
 
 ### Deliverables
 
-- **Test Strategy**: This document
-- **Test Plans**: Per iteration
-- **Test Cases**: In Azure DevOps
-- **Acceptance Criteria**:
-  - Resolution of all critical/major issues before release
-  - 75% of minor bugs resolved
-  - 25% of cosmetic bugs fixed
+- **Test Strategy** – this document
+- **Testing Dashboard** – a DevOps dashboard giving an overview of QA
+- **Test Plans** - per Iteration, in Azure DevOps and execution reports
+- **Test Cases** - work items in Azure DevOps
+
+### Acceptance Criteria
+
+The acceptance criteria for the project in the Test Strategy are as follows:
+
+Bugs and Enhancements resolution:
+
+- All critical and major issues identified during testing will be addressed and fixed before release to ensure a high-quality and reliable solution.
+- Clients can prioritize up to three bugs or enhancements per Sprint using the "Priority Override" tag. These flagged bugs/enhancements will be treated with the same priority as Critical or Major items, ensuring prompt attention and resolution.
+- At least 75% of minor bugs will be resolved, enhancing the overall user experience and system performance.
+- A minimum of 25% of cosmetic bugs will be fixed to improve the system's visual appeal and user interface.
+In addition to the above, the following criteria must also be met for acceptance:
+- All tests have been executed, and test results have been documented.
+- Successful deployment to Test and Integration (if applicable) environments has been completed without critical issues.
+
+By adhering to these acceptance criteria, the project aims to deliver a robust and efficient solution that meets user requirements and ensures high accuracy in data extraction while addressing and resolving identified issues to deliver a reliable and seamless user experience.
+
+## QA Model
+
+### Artifacts Overview
+
+| Artifact       | Approach                                      |
+|----------------|----------------------------------------------|
+| Test Plan      | Created per iteration                        |
+| Test Suites    | Created inside test plan                     |
+| Test Cases     | Linked to user stories                       |
+| Shared Steps   | Applied to test cases with repetitive steps  |
+| Test Parameters| Used as test data                            |
+| Test Runs      | Test executions                              |
+| Bugs           | Linked to user stories                       |
+| Enhancements   | Linked to user stories                       |
+
+### Tags
+
+The following DevOps tags will be used to classify items for the testing process:
+
+| Tag                | Apply to           | Description                                                                                         |
+|--------------------|--------------------|-----------------------------------------------------------------------------------------------------|
+| UI                 | Bug or Enhancement | Identify issues or enhancements related to user interface, layout, design, and usability.           |
+| Data               | Bug or Enhancement | Focus on data handling, validation, storage, or retrieval within the application.                   |
+| Functionality      | Bug or Enhancement | Relates to bugs or enhancements in the core functionalities of the software.                         |
+| Performance        | Bug or Enhancement | Highlights bugs or enhancements regarding speed, responsiveness, or overall performance.             |
+| Compatibility      | Bug or Enhancement | Deals with compatibility issues or enhancements with various devices, browsers, or operating systems.|
+| Security           | Bug or Enhancement | Concerns security vulnerabilities or measures within the application.                                |
+| Documentation      | Bug or Enhancement | Refers to issues or enhancements in software documentation, such as user manuals or technical guides.|
+| Localization       | Bug or Enhancement | Covers bugs or enhancements related to localization and internationalization.                        |
+| Integration        | Bug or Enhancement | Focuses on issues or enhancements related to external system or service integration.                 |
+| Accessibility      | Bug or Enhancement | Addresses accessibility issues or enhancements for users with disabilities.                          |
+| Acceptance Testing | Bug or Enhancement | Bugs or enhancements raised by the client during acceptance testing.                                 |
+| Priority Override  | Bug or Enhancement | Non-critical items prioritized by the client to be treated with higher importance.                   |
+
+### Bugs vs Enhancements vs Features
+
+In the QA Model, we differentiate between Bugs, Enhancements, and Features based on their characteristics and impact on the system:
+
+| Type         | Definition                                                                                                                                                 |
+|--------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Bug          |A bug is defined as a defect in the system that causes a User Story to fail its acceptance criteria. Bugs are defects that directly impact the functionality and usability of the system. When a User Story does not meet its specified acceptance criteria due to a defect, it is considered a bug and must be addressed and resolved before release.  |
+| Enhancement  | An enhancement is like a bug but does not cause a failure in the acceptance criteria of a User Story. Enhancements are typically improvements or optimizations to existing functionalities, often categorized as Minor or Cosmetic in severity. They aim to enhance the overall user experience or system performance. NB If an Enhancement requires an effort exceeding 4 hours, it will typically be redefined as a Feature. |
+| Feature      | A Feature involves a set of User Stories (requirements) that introduce new functionalities or significant improvements to the system. New Feature requests are scheduled for subsequent Sprints or phases of the project to accommodate their complexity and scope.  |
+
+By classifying and handling Bugs, Enhancements, and Features accordingly, the team ensures that critical items are addressed promptly, while improvements and new functionalities are effectively managed and planned to enhance the overall system over time. This approach allows us to maintain a high-quality and stable system throughout the project lifecycle.
+
+NB Issues that are referenced in the project are project-related issues as opposed to a bug or an enhancement and therefore outside the scope of this document.
+
+### Bugs and Enhancements Model
+
+This section outlines our approach to managing and resolving bugs and enhancements throughout the development lifecycle. It provides guidelines for tracking, prioritizing, and addressing issues, ensuring a clear focus on delivering a high-quality product. Effective collaboration and efficient issue resolution contribute to an exceptional deliverable that meets client expectations and requirements.
+
+#### Tracking Rules
+
+To maintain a structured and efficient bug and enhancement tracking process, the following rules will be adhered to:
+1.	Linkage to User Stories: Bugs or Enhancements must be linked to the relevant User Story as child items, ensuring clear traceability and alignment with project requirements.
+2.	Steps to Reproduce: Bugs must include detailed steps to reproduce. This information is crucial for the development team to accurately identify and resolve the problem.
+3.	Log Files (if available): Bugs or Enhancements should include log files, where applicable, to provide additional diagnostic information that aids in understanding and resolving the issue.
+4.	Screen Capture (where applicable): Whenever possible, include screen captures that visually demonstrate the encountered bug or enhancement. These visuals assist the development team in quickly grasping the nature of the issue.
+5.	Customer Priority Override: Clients have the option to flag up to three Bugs or Enhancements per sprint with the "Priority Override" tag (more detail in the next section). This enables customers to highlight specific bugs or enhancements they consider critical or major, regardless of their initial classification by the Test Engineer. These flagged items will receive immediate attention and priority for resolution, ensuring customer-driven focus and satisfaction.
+
+By following these bug-tracking rules, we ensure a comprehensive and effective approach to managing bugs and enhancements throughout the development process. These guidelines facilitate clear communication, streamlined issue resolution, and a high level of customer engagement in the project's success.
+
+#### Priority Override
+
+To empower customers and address their specific concerns, we introduce the concept of "Priority Override”. As stated, this initiative allows customers to flag certain bugs or enhancements as critical or major, even if they are initially classified as minor or cosmetic by the development team. The objective is to ensure that the customer's priorities are addressed promptly, resulting in a highly satisfactory user experience.
+
+Key points about “Priority Override”:
+
+1.	Priority Override Option: Customers can flag up to three bugs or enhancements per sprint, regardless of their original classification. These flagged items receive immediate attention and become the primary focus for resolution.
+2.	Enhancing User Satisfaction: By giving customers, the ability to directly influence priority, we acknowledge their unique perspective and understanding of their business needs. This results in a solution that better aligns with their requirements and enhances overall user satisfaction.
+3.	Rapid Resolution: Customer-flagged items are treated as top priorities, ensuring swift resolution and deployment of bug fixes or enhancements. This approach demonstrates our commitment to delivering a solution that fully addresses customer expectations.
+4.	Balancing Priority: While customer feedback is crucial, the development team also maintains a balanced approach to prioritize other critical defects impacting the project. This ensures that the overall stability and quality of the solution are not compromised.
+
+By implementing the Priority Override process, we reinforce our customer-centric approach, fostering collaboration, and enabling seamless integration of customer feedback into the development process. This initiative significantly contributes to the success of the project and the creation of a product that aligns precisely with the customer's vision and requirements.
+
+#### Management
+
+To ensure effective management and resolution of bugs and enhancements, the following guidelines will be followed:
+
+1.	Bug/Enhancement Analysis: Analysing bugs is a crucial step in the testing process. Proper bug analysis helps identify the root causes, understand their impact, and facilitate effective bug and enhancement resolution. Bugs and Enhancements will be reviewed by the Test Engineer and Prepper to understand the reported symptoms, steps to reproduce the problem, and any additional information provided by the reporter.
+2.	Work Estimation: Bugs and Enhancements will be estimated in a manner like tasks, with time allocated in hours for each item. Work estimation will be populated by the respective Engineer.
+3.	Severity Designation: The Severity designation for each Bug and Enhancement will be decided by the Test Engineer responsible for the testing process. The Test Engineer will carefully assess the impact on the overall system and user experience, considering factors such as functionality, performance, and usability. This standardized approach to Severity designation enhances communication within the team and enables focused resolution efforts, ultimately contributing to a more efficient and effective development process.
+4.	Assignment to Sprint Iteration: Bugs and Enhancements must be assigned to the relevant Sprint iteration to be addressed by Engineers during that Sprint. Bugs and Enhancements will be assigned in the current Sprint if capacity allows with Critical, Major, and Priority Override items taking precedence.
+5.	Engineer Assignment: Bugs and Enhancements must be assigned to the respective Engineer responsible for fixing them. If a Bug is assigned to the Test Engineer, it indicates that the Bug is under clarification or review and is not yet ready to be fixed.
+6.	Prepper Involvement: For complex Bugs that require substantial reworking of a User Story, the Prepper may be involved in the resolution process.
+7.	Closure by Test Engineer: Only the Test Engineer is authorized to close Bugs and Enhancements once they have been resolved and verified.
+8.	Priority Override Handling: Bugs or Enhancements flagged as "Priority Override" will be treated with the same priority as Critical or Major items, ensuring prompt attention and resolution.
+9.	Enhancements with Spelling or Grammatical Errors: Enhancements primarily related to spelling or grammatical errors, which do not impact core functionality or user experience, will not incur resolution time billing. The development team will address these minor items as part of their routine review and improvement process, maintaining a high level of product quality without additional costs for minor text-related enhancements.
+10.	Enhancements Over 4 Hours: If an Enhancement is estimated to take over 4 hours to implement, it should be re-evaluated and converted into a Feature. Features require detailed User Stories and planning, and they may be scheduled for subsequent Sprints or phases of the project. This approach ensures that the current sprint remains focused on achievable tasks and prevents scope creep, allowing for more effective planning and execution.
+
+By adhering to these guidelines, we promote a systematic and collaborative approach to managing bugs and enhancements, ensuring timely resolution and an exceptional level of product quality.
+
+#### Lifecycle
+
+| Status    | Description                                                                                                                                                      |
+|-----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| New       | Bug assignments rules: 
+- A New Bug or Enhancement created by the Test Engineer could be assigned to the Engineer responsible for the related User Story.
+- A Bug or Enhancement has been created by Engineer the Bug should be assigned to the Test Engineer. 
+- If there is no linked User Story, then the Product Owner / Scrum Master must be assigned. 
+   |
+| Active    | Active Bugs and Enhancements means the item is being fixed by engineers now. The Engineer should mark the item Active as soon as work starts.                                             |
+| Resolved  | Only responsible Engineers should mark the Bug as Resolved. The Engineer must test at least once to be sure that Bug is fixed, and no clear side effects appear. To verify a fix, a developer should attempt to reproduce the Bug and look for more unexpected behavior. If necessary, they should reactivate the Bug if they mark the Bug as Resolved.        |
+| Closed    | Only the Test Engineer should close Bugs or Enhancements. 
+ 
+Before closing a Bug or Enhancement the item should be verified by the Test Engineer attempting to reproduce the Bug or Enhancement and look for more unexpected behavior. If necessary, the Test Engineer should reactivate the Bug or Enhancement.  |
+
+#### Closing Reasons
+
+| Reason         | Description                                                                                 |
+|----------------|---------------------------------------------------------------------------------------------|
+| Fixed          | Bug is fixed.                                                                               |
+| Deferred       | Deferring a fix until the next product release.                                                           |
+| Duplicate      | A bug has already been reported, and you can link each Bug with the Duplicate/Duplicate link type and close one of the bugs.  |
+| As Designed    | The feature works as designed.                                                                  |
+| Cannot Reproduce | The Test Engineer cannot reproduce the bug or enhancement (and ideally can show it no longer exists). |
+| Obsolete       | The feature related to the Bug is no longer in the product.                                 |
+
+#### Bug Severity Qualification
+
+| Severity   | Description                                                                                                                                                   |
+|------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Critical   | This defect indicates a complete shut-down of the process or application and nothing can proceed further. An example of a critical defect is an application’s returning a server error message after a login attempt.  |
+| Major      | Affects key functionality of an application or process and the application is not behaving in line with the requirements. For example, an email provider does not allow adding more than one email address to the recipient field. |
+| Minor      | A minor function does not behave as expected or outlined in the requirements. An example of this is a broken link.    |
+| Cosmetic   | Primarily related to the application UI. For example, there is a typo, or a button is the wrong colour.  |
+
+### Test Plan Composition
+
+The "Test Plan" composition is structured using the following approaches:
+1.	Iteration-based: The Test Plan is organized around project iterations or sprints. Each iteration focuses on specific development and testing activities, ensuring that features are thoroughly tested within a defined time frame.
+2.	Area-based: The Test Plan is categorized based on different areas or modules of the application. This approach allows for targeted testing of individual components or functionalities, ensuring comprehensive coverage of the entire system.
+3.	Composed by Test Suites: The Test Plan is composed of various Test Suites, each containing a set of related test cases. These Test Suites are designed to efficiently manage and execute specific types of testing activities. 
+4.	Backlog-based Feature-based Test Suites: The Test Plan aligns with the backlog and is organized into Feature-based Test Suites. Each suite corresponds to specific backlog items (features or user stories) and is designed to thoroughly test the functionality and acceptance criteria associated with those items.
+
+By adopting these different approaches in the Test Plan composition, the testing process becomes more structured, organized, and targeted, allowing for efficient testing and delivery of a high-quality product.
 
 ## Environments
 
+The Environments section of the Test Strategy focuses on the setup and configuration of different project environments to facilitate thorough testing and validation of the software solution. These environments play a crucial role in simulating real-world scenarios and ensuring that the application functions as intended across various stages of the development lifecycle.
+
+### General Principles
+
+The following general principles will be applied to the various environments:
+
+- Development Engineers do not change the Test environment.
+- Only the Test Engineer manages/approves any changes to the Test and Integration environments.
+
+### Environments
+
 | Type         | Scope   | Domain  | Quantity | Description |
 |--------------|---------|---------|----------|-------------|
-| Engineering  | Yes     | Eir Evo | 1        | Individual sandboxes |
-| Test         | Yes     | Eir Evo | 1        | Testing environment     |
-| Production   | Yes     | Eir Evo | 1        | Live environment        |
+| Engineering  | Yes     | Eir Evo | 1        | Individual sandboxes. This environment is where the initial development and coding of the solution take place. It provides developers with a sandbox to create, test, and iterate on features without affecting the live or test systems. |
+| Test         | Yes     | Eir Evo | 1        | Testing environment. The Test environment is dedicated to testing the solution against defined test cases and scenarios. It ensures that the application meets quality standards and requirements before moving to the next phase.     |
+| Production   | Yes     | Eir Evo | 1        | Live environment. This is the live environment where the final, fully tested solution is deployed and made available to end-users. It is the operational environment where the application runs in a production-ready state.        |
 
 ## Supplemental
 
 ### Test Accounts
 
-| Account                        | Role/Persona | Environment | Domain   | Notes               |
-|---------------------------------|--------------|-------------|----------|---------------------|
-|  | Teammate      | Test        | Eir Evo  | Test Engineer account|
+ Account                              | Role/Persona  | Environment | Domain  | Notes                          |
+| ------------------------------------- | ------------- | ----------- | ------- | ------------------------------ |
+| Edit Weeks | Teammate      | Test        | Eir Evo | Test Engineer           |
+|Akash Jadhav| System Admin  | Test        | Eir Evo | Tech-Lead       |
+| Edit Weeks | Teammate      | Production  | Client  | Test Engineer     |
+
+### Client Testers
+
+| Name        | Role (Persona) | Notes                          |
+| ----------- | -------------- | ------------------------------ |
+| Ben Weeks   | Teammate, Admin | Ben will perform end-user testing in the UAT environment. |
+
 
 ### CI/CD
 
-CI/CD pipelines will be used for deployments to test environments. Service accounts will not be used for testing.
+The solution will be deployed to the various test environments using a DevOps CI/CD deployment pipeline configured by the Operations Engineer and separate service accounts. For the avoidance of confusion, these service accounts will not be used for testing.
 
 ## Tools
 
-- **Azure DevOps**: Test management and execution tracking.
+### Test Tools
+
+| Type         | Scope   | Domain  |
+|--------------|---------|---------|
+| Azure DevOps | Yes  | Test management and execution tracking  |
+| Github | Yes  | Version control, collaboration, and code review.  |
+| Visual Studio Code | Yes  | Validating code quality directly through extensions and tools.  |
 
 ## Risks
 
@@ -363,126 +594,8 @@ CI/CD pipelines will be used for deployments to test environments. Service accou
 | 90564 | HR or Accounts may put blockers on Zapp.ie  | HR or Accounts blockers                 | Start conversation with HR accounts     |
 | 90882 | API endpoint may not return required data   | Looping through multiple endpoints      | Accept performance hit, raise issue     |
 
-## Acceptance Testing
 
-Acceptance Testing involves the client and Test Engineer working together to verify the solution's readiness for production. The process includes iterative deployments and collaborative testing with domain experts from the client's organization.
 
-## Pull Request Review Testing
-
-Pull requests are used for code quality testing, allowing collaborative code reviews to maintain high standards of readability, maintainability, and performance.
-
-## Pull Request Review Testing
-
-A Pull Request (PR) review testing is a critical step in the development process where changes are carefully examined before they are merged into the main codebase. During a PR review, we check for bugs, enhancements, readability, performance, and alignment with project requirements. The key aspects of the PR testing include:
-
-- **Code Review and Validation**: Focus on reviewing the code quality and validating its functionality.
-- **Code Quality Assurance**: Ensures the code meets required standards.
-- **PR Validation**: Involves checking correctness, style, and adherence to project requirements.
-- **Merge Readiness Review**: Ensures that a PR is ready to be merged into the main branch after all necessary checks.
-- **Peer Review and Verification**: Collaborative review of code and verification through testing.
-
-## QA Model
-
-### Artifacts Overview
-
-| Artifact      | Approach                                      |
-| ------------- | --------------------------------------------- |
-| Test Plan     | Created per iteration                         |
-| Test Suites   | Created inside test plans                     |
-| Test Cases    | Linked to user stories                        |
-| Shared Steps  | Applied to test cases with repetitive steps   |
-| Test Parameters | Used as test data                           |
-| Test Runs     | Test executions                               |
-| Bugs          | Linked to user stories                        |
-| Enhancements  | Linked to user stories                        |
-
-### Tags
-
-The following DevOps tags will be used to classify items for the testing process:
-
-| Tag            | Apply to               | Description                                                    |
-| -------------- | ---------------------- | -------------------------------------------------------------- |
-| UI             | Bug or Enhancement     | Identifies issues or enhancements related to the user interface.|
-| Data           | Bug or Enhancement     | Issues or enhancements related to data handling or validation.  |
-| Functionality  | Bug or Enhancement     | Core functionality-related issues or enhancements.              |
-| Performance    | Bug or Enhancement     | Highlights performance-related issues or improvements.          |
-| Compatibility  | Bug or Enhancement     | Issues or enhancements related to compatibility with devices or browsers. |
-| Security       | Bug or Enhancement     | Security vulnerabilities or measures.                           |
-| Documentation  | Bug or Enhancement     | Issues or enhancements related to documentation.                |
-| Localization   | Bug or Enhancement     | Localization or internationalization aspects.                   |
-| Integration    | Bug or Enhancement     | Issues or enhancements related to integrating with external systems.|
-| Accessibility  | Bug or Enhancement     | Enhancements related to accessibility.                          |
-| Acceptance Testing | Bug or Enhancement | Raised by the client during Acceptance Testing.                 |
-| Priority Override | Bug or Enhancement  | Allows the client to prioritize up to three issues per sprint.  |
-
-### Bugs vs Enhancements vs Features
-
-- **Bug**: A defect that causes a user story to fail its acceptance criteria and must be addressed before release.
-- **Enhancement**: An improvement that does not cause failure but enhances functionality, user experience, or performance.
-- **Feature**: New functionalities or significant improvements, typically represented as a set of user stories.
-
-### Bugs and Enhancements Model
-
-- **Tracking Rules**: Bugs or enhancements are linked to user stories. Issues must include steps to reproduce and screen captures when applicable.
-- **Priority Override**: Clients can flag up to three bugs or enhancements per sprint as critical or major, ensuring these items are prioritized.
-
-### Management
-
-Bugs and enhancements are tracked and managed according to the following guidelines:
-
-- **Bug/Enhancement Analysis**: Test Engineers and Preppers review bugs and enhancements to understand symptoms and diagnose root causes.
-- **Work Estimation**: Time is allocated for fixing bugs or implementing enhancements.
-- **Severity Designation**: Determined by the Test Engineer based on the impact of the issue.
-- **Sprint Assignment**: Bugs and enhancements are assigned to the relevant sprint.
-- **Engineer Assignment**: Engineers are assigned to fix specific issues, with Test Engineers responsible for verification and closure.
-
-### Lifecycle
-
-1. **New**: A bug or enhancement is created and assigned to the appropriate engineer or Test Engineer.
-2. **Active**: Work on the issue begins.
-3. **Resolved**: The engineer resolves the issue and tests it to confirm.
-4. **Closed**: The Test Engineer verifies the fix and closes the issue.
-
-### Closing Reasons
-
-- **Fixed**: The bug is fixed.
-- **Deferred**: Fix is postponed until the next release.
-- **Duplicate**: The issue was previously reported.
-- **As Designed**: The feature works as intended.
-- **Cannot Reproduce**: The issue could not be reproduced.
-- **Obsolete**: The feature is no longer in the product.
-
-### Bug Severity Qualification
-
-| Severity | Description                                                                 |
-| -------- | --------------------------------------------------------------------------- |
-| Critical | Complete shutdown of the process or application; nothing can proceed further.|
-| Major    | Affects key functionality; application is not behaving as required.          |
-| Minor    | A minor function does not behave as expected.                                |
-| Cosmetic | Related to the UI, such as a typo or color inconsistency.                    |
-
-## Test Plan Composition
-
-The Test Plan is structured using the following approaches:
-
-- **Iteration-based**: Organized around project sprints.
-- **Area-based**: Categorized by different areas or modules of the application.
-- **Composed by Test Suites**: Features are grouped into test suites with specific test cases.
-- **Backlog-based**: Test suites align with backlog items to ensure thorough testing of features.
-
-## Environments
-
-The environments section focuses on the setup and configuration of project environments:
-
-| Type         | Scope  | Domain  | Quantity | Description                                    |
-| ------------ | ------ | ------- | -------- | ---------------------------------------------- |
-| Engineering  | Yes    | Eir Evo | 1        | Initial development and coding environment.     |
-| Test         | Yes    | Eir Evo | 1        | Dedicated to testing the solution.              |
-| Production   | Yes    | Eir Evo | 1        | Live environment where the final solution runs. |
-
-## Supplemental
-
-### Test Accounts
 
 | Account                              | Role/Persona  | Environment | Domain  | Notes                          |
 | ------------------------------------- | ------------- | ----------- | ------- | ------------------------------ |
