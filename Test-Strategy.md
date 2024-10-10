@@ -496,16 +496,10 @@ By adhering to these guidelines, we promote a systematic and collaborative appro
 
 | Status    | Description                                                                                                                                                      |
 |-----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| New       | Bug assignments rules: 
-- A New Bug or Enhancement created by the Test Engineer could be assigned to the Engineer responsible for the related User Story.
-- A Bug or Enhancement has been created by Engineer the Bug should be assigned to the Test Engineer. 
-- If there is no linked User Story, then the Product Owner / Scrum Master must be assigned. 
-   |
+| New       | Bug assignments rules: A New Bug or Enhancement created by the Test Engineer could be assigned to the Engineer responsible for the related User Story. A Bug or Enhancement has been created by Engineer the Bug should be assigned to the Test Engineer. If there is no linked User Story, then the Product Owner / Scrum Master must be assigned. |
 | Active    | Active Bugs and Enhancements means the item is being fixed by engineers now. The Engineer should mark the item Active as soon as work starts.                                             |
 | Resolved  | Only responsible Engineers should mark the Bug as Resolved. The Engineer must test at least once to be sure that Bug is fixed, and no clear side effects appear. To verify a fix, a developer should attempt to reproduce the Bug and look for more unexpected behavior. If necessary, they should reactivate the Bug if they mark the Bug as Resolved.        |
-| Closed    | Only the Test Engineer should close Bugs or Enhancements. 
- 
-Before closing a Bug or Enhancement the item should be verified by the Test Engineer attempting to reproduce the Bug or Enhancement and look for more unexpected behavior. If necessary, the Test Engineer should reactivate the Bug or Enhancement.  |
+| Closed    | Only the Test Engineer should close Bugs or Enhancements. Before closing a Bug or Enhancement the item should be verified by the Test Engineer attempting to reproduce the Bug or Enhancement and look for more unexpected behaviour. If necessary, the Test Engineer should reactivate the Bug or Enhancement.  |
 
 #### Closing Reasons
 
