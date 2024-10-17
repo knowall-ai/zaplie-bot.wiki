@@ -1,6 +1,6 @@
 <table>
   <tr>
-    <th>Issue</th>
+    <th>Problem description</th>
     <th>Resolution</th>
   </tr>
   <tr>
