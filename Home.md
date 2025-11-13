@@ -1,1 +1,1 @@
-Welcome to the Zapp.ie wiki!
+Welcome to the Zaplie wiki!

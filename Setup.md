@@ -2,7 +2,7 @@
 
 To sign up for a new single-license tenant for development purposes go to [Microsoft 365](https://www.microsoft.com/en-gb/microsoft-365/business/compare-all-microsoft-365-business-products) and choose `Microsoft 365 Business Basic - Trial`. NB In our experience "purchasing" a trial (your card details are still required) failed, and we needed to purchase a `Microsoft 365 Business Basic` license.
 
-> If you receive `Please try again in a few minutes. We are unable to complete the verification check on your payment method at this time` see [Troubleshooting](https://github.com/BenGWeeks/Zapp.ie/wiki/Troubleshooting).
+> If you receive `Please try again in a few minutes. We are unable to complete the verification check on your payment method at this time` see [Troubleshooting](https://github.com/knowall-ai/GetZapl.ie/wiki/Troubleshooting).
 
 > If you created the tenant another way where you logged in with your personal Microsoft account, go to the [Azure Admin Portal](https://portal.azure.com) and log in with your personal account and create a new account (e.g. `firstname.lastname@tenantname.onmicrosoft.com`) and grant it `Global Administrator` and `Global Billing` roles.
 
